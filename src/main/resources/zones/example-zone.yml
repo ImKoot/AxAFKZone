@@ -2,25 +2,25 @@
 # ITEM BUILDER: https://docs.artillex-studios.com/item-builder.html
 
 messages:
-  entered: "&#FF8855You have entered the AFK zone! You will get a reward in &#CC0055%time%&#FF8855!"
-  left: "&#FF8855You have left the AFK zone! You stayed here for &#CC0055%time%&#FF8855!"
+  entered: "&#FF69B4You sat on the couch! 🛋 Do absolutely nothing and a prize will arrive in &#00FFFF%time%&#FF69B4!"
+  left: "&#FF69B4You got up from the couch! You napped for &#00FFFF%time%&#FF69B4. Your back thanks you!"
   # the %rewards% line will be duplicated for every reward given
   reward:
-    - "&#FF8855You have waited for &#CC0055%time% &#FF8855and you have been rewarded:"
+    - "&#FF69B4You did NOTHING for &#00FFFF%time% &#FF69B4and the universe rewards your dedication:"
     - "&7 - &f%reward%"
 
 # set any of the lines to "" if you want to disable one of them
 in-zone:
-  title: "&#CC0055⌚ &7| &#FF8855ʏᴏᴜ ᴀʀᴇ ᴀғᴋ &7| &#CC0055⌚"
-  subtitle: "&#FFBB00Next reward in: &#CC0055%time%"
-  actionbar: ""
+  title: "&#00FFFF💤 &7| &#FF69B4ꜱʟᴇᴇᴘɪɴɢ ᴘʟᴇᴀꜱᴇ ᴅᴏɴ'ᴛ ᴅɪꜱᴛᴜʀʙ &7| &#00FFFF💤"
+  subtitle: "&#FFEE55Free stuff in: &#00FFFF%time%"
+  actionbar: "&#FF69B4zzz... &#00FFFFzzz... &#FF69B4zzz..."
   # remove the section to disable
   bossbar:
-    name: "&#CC0055⌚ &7| &#FF8855ʏᴏᴜ ᴀʀᴇ ᴀғᴋ &7| &#FFBB00Next reward in: &#CC0055%time%"
+    name: "&#00FFFF💤 &7| &#FF69B4ʟᴏᴀᴅɪɴɢ ᴘʀɪᴢᴇ... &7| &#FFEE55Free stuff in: &#00FFFF%time%"
     # colors: https://javadoc.io/static/net.kyori/adventure-api/4.17.0/net/kyori/adventure/bossbar/BossBar.Color.html
-    color: RED
+    color: PINK
     # styles: https://javadoc.io/static/net.kyori/adventure-api/4.17.0/net/kyori/adventure/bossbar/BossBar.Overlay.html
-    style: NOTCHED_20
+    style: NOTCHED_10
 
 # the required permission to gain rewards in this zone
 # example: axafkzone.vip
@@ -28,10 +28,10 @@ in-zone:
 permission: ""
 
 # how often should a reward be rolled? (in seconds)
-reward-time-seconds: 60
+reward-time-seconds: 30
 
 # how many rewards should be rolled after the time has passed?
-roll-amount: 3
+roll-amount: 2
 
 # chances can go over 100%
 # you can add as many rewards as you would like
@@ -42,14 +42,29 @@ rewards:
     # optional: time spent in the afk zone required to get this reward, in seconds
     minimum-time: 0
     maximum-time: 100000
-    display: "&#AAAAAA1x Iron Ingot"
+    display: "&#CC9966A Suspicious Loaf of Bread"
     commands:
-      - "give %player% iron_ingot 1"
+      - "give %player% bread 1"
   - chance: 25.0
-    display: "&#88FFFF1x Diamond"
+    display: "&#88FFFFA Shiny Rock (it's a diamond)"
     items:
       - amount: 1
         material: diamond
+  - chance: 15.0
+    display: "&#FFAA00A Participation Trophy (golden apple)"
+    items:
+      - amount: 1
+        material: golden_apple
+  - chance: 8.0
+    display: "&#55FF55Emotional Support Cookies x16"
+    items:
+      - amount: 16
+        material: cookie
+  - chance: 2.0
+    display: "&#FF55FFThe Legendary Potato of Laziness"
+    items:
+      - amount: 1
+        material: poisonous_potato
 
 zone:
   location1: "IF YOU SEE THIS, SOMETHING HAS GONE REALLY REALLY WRONG"

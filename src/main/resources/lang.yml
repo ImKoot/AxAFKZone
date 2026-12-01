@@ -2,18 +2,18 @@
 
 help:
   - " "
-  - "<gradient:#FF8800:#CC0055><b>AxAFKZone</b></gradient> <#FF7700>Help"
-  - " <#FF7700>➤ <white>/axafkzone reload <#DDDDDD>| <#FFAA00>Reload plugin"
-  - " <#FF7700>➤ <white>/axafkzone wand <#DDDDDD>| <#FFAA00>Give wand"
-  - " <#FF7700>➤ <white>/axafkzone create <zone> <#DDDDDD>| <#FFAA00>Create zone"
-  - " <#FF7700>➤ <white>/axafkzone delete <zone> <#DDDDDD>| <#FFAA00>Delete zone"
-  - " <#FF7700>➤ <white>/axafkzone redefine <zone> <#DDDDDD>| <#FFAA00>Update zone area"
-  - " <#FF7700>➤ <white>/axafkzone tp <zone> <#DDDDDD>| <#FFAA00>Teleport to center of zone"
+  - "<gradient:#FF69B4:#00FFFF><b>🛋 CouchPotato™</b></gradient> <#FF69B4>Help (for lazy people)"
+  - " <#FF69B4>➤ <white>/axafkzone reload <#DDDDDD>| <#00FFFF>Turn it off and on again"
+  - " <#FF69B4>➤ <white>/axafkzone wand <#DDDDDD>| <#00FFFF>Summon the Magic Stick of Measuring"
+  - " <#FF69B4>➤ <white>/axafkzone create <zone> <#DDDDDD>| <#00FFFF>Build a nap zone"
+  - " <#FF69B4>➤ <white>/axafkzone delete <zone> <#DDDDDD>| <#00FFFF>Yeet a nap zone into the void"
+  - " <#FF69B4>➤ <white>/axafkzone redefine <zone> <#DDDDDD>| <#00FFFF>Make the nap zone bigger (or smaller, we don't judge)"
+  - " <#FF69B4>➤ <white>/axafkzone tp <zone> <#DDDDDD>| <#00FFFF>Teleport to the exact middle of the nap zone"
   - " "
 
 reload:
-  success: "&#33FF33Plugin successfully reloaded!"
-  failed: "&#FF3333Failed to reload the plugin! Something is wrong in the &f%file%&#FF3333 file, look in the console or use a yaml validator to fix the errors!"
+  success: "&#33FF33Plugin rebooted! Did it fix the problem? Probably! 🎉"
+  failed: "&#FF3333Oopsie woopsie! Something is broken in the &f%file%&#FF3333 file. Check the console or a yaml validator, and maybe stop typing with your elbows."
 
 time:
   second: "s"
@@ -23,45 +23,47 @@ time:
 
 selection-wand:
   material: "GOLDEN_AXE"
-  name: "&#FF8800&lSELECTION WAND"
+  name: "&#FF69B4&l✨ THE STICK OF DESTINY ✨"
   lore:
     - " "
-    - "&#FF8800ʟᴇғᴛ ᴄʟɪᴄᴋ"
-    - " &7- &fSelect position #1"
+    - "&#00FFFFʟᴇғᴛ ᴄʟɪᴄᴋ"
+    - " &7- &fPoke the first corner"
     - " "
-    - "&#FF8800ʀɪɢʜᴛ ᴄʟɪᴄᴋ"
-    - " &7- &fSelect position #2"
+    - "&#00FFFFʀɪɢʜᴛ ᴄʟɪᴄᴋ"
+    - " &7- &fPoke the other corner"
+    - " "
+    - "&7&oNot a real axe. Please don't chop the couch."
     - " "
 
 zone:
-  created: "&#FF8855You have created a zone named &#CC0055%name%&#FF8855!"
-  deleted: "&#FF8855You have deleted the zone named &#CC0055%name%&#FF8855!"
-  not-found: "&#FF8855Can't find zone named &#CC0055%name%&#FF8855!"
-  already-exists: "&#FF8855Zone with name &#CC0055%name% &#FF8855already exists!"
-  ip-limit: "&#FF8855You can not have any more accounts in this zone from your IP address."
-  redefined: "&#FF8855You have redefined the zone named &#CC0055%name%&#FF8855!"
+  created: "&#FF69B4Nap zone &#00FFFF%name% &#FF69B4has been born! Congratulations, it's a rectangle! 🥳"
+  deleted: "&#FF69B4Nap zone &#00FFFF%name% &#FF69B4has been yeeted into the void. Press F. 🫡"
+  not-found: "&#FF69B4I looked everywhere for a zone named &#00FFFF%name%&#FF69B4. Under the couch too. Nothing. 🔍"
+  already-exists: "&#FF69B4A zone named &#00FFFF%name% &#FF69B4already exists! Be more original, my friend."
+  ip-limit: "&#FF69B4Whoa there! Too many of your alts are napping here. We can see you. 👀"
+  redefined: "&#FF69B4Zone &#00FFFF%name% &#FF69B4got a makeover! It's never looked better. 💅"
 
 teleport:
-  success: "&#FF8855Successfully teleported to the &#CC0055%name% &#FF8855zone!"
-  fail: "&#FF8855Can't teleport to the &#CC0055%name% &#FF8855zone, because the world is not loaded!"
+  success: "&#FF69B4Zoooom! You have arrived at the &#00FFFF%name% &#FF69B4zone! 🚀"
+  fail: "&#FF69B4Can't teleport to the &#00FFFF%name% &#FF69B4zone, because its world is on vacation (not loaded)! 🏖"
 
 selection:
-  pos1: "&#FFBB00Selected &#CC0055POSITION #1 &7- &#DDDDDD%location%"
-  pos2: "&#FFBB00Selected &#CC0055POSITION #2 &7- &#DDDDDD%location%"
-  no-selection: "&#CC0055You must select 2 corners with /axafkzone wand to create a new zone!"
-  small-selection: "&#CC0055The zone selected only has a height of 1, make sure that you didn't just select the ground level!"
+  pos1: "&#FFEE55Poked &#00FFFFCORNER #1 &7- &#DDDDDD%location% &#FFEE55Nice poke!"
+  pos2: "&#FFEE55Poked &#00FFFFCORNER #2 &7- &#DDDDDD%location% &#FFEE55Chef's kiss! 🤌"
+  no-selection: "&#00FFFFYou need to poke 2 corners with /axafkzone wand first. Geometry is a harsh mistress."
+  small-selection: "&#00FFFFYour zone is exactly 1 block tall. That's a carpet, not a zone! Did you just select the floor? 🧐"
 
 commands:
-  invalid-value: "&#FF0000Invalid parameter: &#BB0000%value%"
-  invalid-command: "&#FF0000Invalid command or subcommand!"
-  missing-argument: "&#FF0000Missing argument! You must specify a value for &#BB0000%value%&#FF0000."
-  no-permission: "&#FF0000You don't have permission to access this command!"
-  out-of-range: "&#FF0000The &#BB0000%number% &#FF0000must be between &#BB0000%min% &#FF0000and &#BB0000%max%&#FF0000!"
-  player-only: "&#FF0000You must be a player to use this command!"
-  invalid-player: "&#FF0000The player &#BB0000%player% &#FF0000can not be found!"
-  invalid-selector: "&#FF0000You can not use this selector in this command!"
+  invalid-value: "&#FF5555That value is nonsense: &#BB0000%value% &#FF5555(please try again, with feeling)"
+  invalid-command: "&#FF5555I don't know that command. Is it a new dance? 💃"
+  missing-argument: "&#FF5555You forgot something! I need a value for &#BB0000%value%&#FF5555. I'm good, but not a mind reader."
+  no-permission: "&#FF5555Nice try! You don't have permission for that. 🚫"
+  out-of-range: "&#FF5555The &#BB0000%number% &#FF5555must be between &#BB0000%min% &#FF5555and &#BB0000%max%&#FF5555. Rules are rules!"
+  player-only: "&#FF5555Only real players can do this. Sorry, console, you're too cool for this."
+  invalid-player: "&#FF5555Player &#BB0000%player% &#FF5555doesn't exist. Maybe they're hiding? 🫥"
+  invalid-selector: "&#FF5555You can't use that selector here. It's chaos magic and it's banned."
 
-update-notifier: "&#FFAA77There is a new version of AxAFKZone available! &#DDDDDD(&#FFFFFFcurrent: &#FF0000%current% &#DDDDDD| &#FFFFFFlatest: &#00FF00%latest%&#DDDDDD)"
+update-notifier: "&#FFAA77Ooh, shiny! A new version of the plugin dropped! &#DDDDDD(&#FFFFFFyou have: &#FF0000%current% &#DDDDDD| &#FFFFFFnewest: &#00FF00%latest%&#DDDDDD) Go update it, you absolute legend."
 
 # do not change this
 version: 3
